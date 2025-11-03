@@ -1,0 +1,82 @@
+<!-- Success checking validatorW3 -->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>History Transaksi - Toko Buku Online</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+
+<body class="light-mode">
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <i class="fas fa-book-open"></i>
+        <h1>Toko Buku Online</h1>
+      </div>
+      <nav class="nav">
+        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+        <a href="stok.html"><i class="fas fa-boxes"></i> Katalog</a>
+        <a href="checkout.html"><i class="fas fa-shopping-cart"></i> Pemesanan</a>
+        <a href="tracking.html"><i class="fas fa-truck"></i> Tracking</a>
+        <a href="laporan.html"><i class="fas fa-chart-bar"></i> Laporan</a>
+        <a href="history.html" class="active"><i class="fas fa-history"></i> History</a>
+        <a href="#" id="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h2><i class="fas fa-history"></i> Riwayat Transaksi</h2>
+      <input type="search" id="searchHistory" placeholder="Cari transaksi..."
+        style="padding:10px 15px; border:1px solid var(--border); border-radius:10px; background:var(--input-bg); color:var(--text);">
+    </div>
+
+    <div class="card">
+      <ul id="historyList" style="list-style:none;">
+        <li style="padding:16px 0; border-bottom:1px solid var(--border-light);">
+          <strong>ORD-001</strong> — Pembelian buku <em>"Algoritma Dasar"</em> senilai <strong>Rp 150.000</strong>
+          <br><small style="color:var(--text-light);">2 Nov 2025 - Status: <span
+              style="color:var(--success);">Selesai</span></small>
+        </li>
+        <li style="padding:16px 0; border-bottom:1px solid var(--border-light);">
+          <strong>ORD-002</strong> — Pembelian buku <em>"Belajar Python"</em> senilai <strong>Rp 200.000</strong>
+          <br><small style="color:var(--text-light);">1 Nov 2025 - Status: <span
+              style="color:var(--warning);">Menunggu</span></small>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Theme Toggle -->
+  <div class="theme-toggle-container">
+    <label class="theme-toggle-label">
+      <input type="checkbox" id="themeToggle">
+      <span class="theme-slider">
+        <i class="fas fa-sun"></i>
+        <i class="fas fa-moon"></i>
+      </span>
+    </label>
+  </div>
+
+  <!-- Loading Screen -->
+  <div id="loadingScreen" class="loading-screen">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p>Memuat...</p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/history.js"></script>
+
+</body>
+
+</html>

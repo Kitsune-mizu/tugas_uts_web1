@@ -1,0 +1,116 @@
+<!-- Success checking validatorW3 -->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Buku - Toko Buku Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/stok.css">
+</head>
+
+<body class="light-mode">
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <h1>Toko Buku Online</h1>
+            </div>
+            <nav class="nav">
+                <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="stok.html" class="active"><i class="fas fa-boxes"></i> Katalog</a>
+                <a href="checkout.html" id="navPemesanan"><i class="fas fa-shopping-cart"></i> Pemesanan</a>
+                <a href="tracking.html"><i class="fas fa-truck"></i> Tracking</a>
+                <a href="laporan.html" class="active"><i class="fas fa-chart-bar"></i> Laporan</a>
+                <a href="history.html"><i class="fas fa-history"></i> History</a>
+                <a href="#" id="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h2>Katalog Buku</h2>
+            <button id="addBookBtn" class="btn-primary">
+                <i class="fas fa-plus"></i> Tambah Buku
+            </button>
+        </div>
+
+        <div class="book-grid" id="bookGrid">
+            <!-- Data buku akan diisi oleh JavaScript -->
+        </div>
+    </main>
+
+    <!-- Modal Tambah Buku -->
+    <div id="addBookModal" class="modal">
+        <div class="modal-content modal-lg">
+            <span class="close">&times;</span>
+            <h2><i class="fas fa-book"></i> Tambah Buku Baru</h2>
+            <form id="addBookForm">
+                <div class="form-group">
+                    <label for="kodeBarang">Kode Barang</label>
+                    <input type="text" id="kodeBarang" placeholder="Masukkan kode buku" required>
+                </div>
+                <div class="form-group">
+                    <label for="namaBarang">Nama Barang</label>
+                    <input type="text" id="namaBarang" placeholder="Masukkan nama buku" required>
+                </div>
+                <div class="form-group">
+                    <label for="jenisBarang">Jenis Barang</label>
+                    <input type="text" id="jenisBarang" placeholder="Contoh: Novel, Referensi" required>
+                </div>
+                <div class="form-group">
+                    <label for="edisi">Edisi</label>
+                    <input type="text" id="edisi" placeholder="Masukkan edisi buku" required>
+                </div>
+                <div class="form-group">
+                    <label for="stok">Stok</label>
+                    <input type="number" id="stok" min="0" placeholder="Jumlah stok tersedia" required>
+                </div>
+                <div class="form-group">
+                    <label for="harga">Harga</label>
+                    <input type="text" id="harga" placeholder="Masukkan harga buku" required>
+                </div>
+                <div class="form-group">
+                    <label for="cover">Cover (URL)</label>
+                    <input type="text" id="cover" placeholder="Masukkan link gambar cover" required>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn-primary"><i class="fas fa-plus"></i> Tambah Buku</button>
+                    <button type="button" class="btn-secondary close">Batal</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- Toggle Theme dengan Slider -->
+    <div class="theme-toggle-container">
+        <label class="theme-toggle-label">
+            <input type="checkbox" id="themeToggle">
+            <span class="theme-slider">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+            </span>
+        </label>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Memuat...</p>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/stok.js"></script>
+
+</body>
+
+</html>

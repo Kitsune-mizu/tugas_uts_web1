@@ -1,0 +1,83 @@
+<!-- Success checking validatorW3 -->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Pengiriman - Toko Buku Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/tracking.css">
+</head>
+
+<body class="light-mode">
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <h1>Toko Buku Online</h1>
+            </div>
+            <nav class="nav">
+                <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="stok.html"><i class="fas fa-boxes"></i> Katalog</a>
+                <a href="checkout.html" id="navPemesanan"><i class="fas fa-shopping-cart"></i> Pemesanan</a>
+                <a href="tracking.html" class="active"><i class="fas fa-truck"></i> Tracking</a>
+                <a href="laporan.html" class="active"><i class="fas fa-chart-bar"></i> Laporan</a>
+                <a href="history.html"><i class="fas fa-history"></i> History</a>
+                <a href="#" id="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h2>Tracking Pengiriman</h2>
+        </div>
+
+        <div class="tracking-search">
+            <div class="search-box">
+                <input type="text" id="trackingNumber" placeholder="Masukkan Nomor Delivery Order">
+                <button id="searchTracking" class="btn-primary">
+                    <i class="fas fa-search"></i> Cari
+                </button>
+            </div>
+        </div>
+
+        <div id="trackingResult" class="tracking-result">
+            <!-- Hasil tracking akan ditampilkan di sini -->
+            <div class="no-result">
+                <i class="fas fa-search"></i>
+                <p>Masukkan nomor DO untuk melacak pengiriman</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toggle Theme dengan Slider -->
+    <div class="theme-toggle-container">
+        <label class="theme-toggle-label">
+            <input type="checkbox" id="themeToggle">
+            <span class="theme-slider">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+            </span>
+        </label>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Memuat...</p>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/tracking.js"></script>
+
+</body>
+
+</html>

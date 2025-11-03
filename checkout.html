@@ -1,0 +1,141 @@
+<!-- Success checking validatorW3 -->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Pemesanan - Toko Buku Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+
+<body class="light-mode">
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <h1>Toko Buku Online</h1>
+            </div>
+            <nav class="nav">
+                <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="stok.html"><i class="fas fa-boxes"></i> Katalog</a>
+                <a href="checkout.html" class="active"><i class="fas fa-shopping-cart"></i> Pemesanan</a>
+                <a href="tracking.html"><i class="fas fa-truck"></i> Tracking</a>
+                <a href="laporan.html" class="active"><i class="fas fa-chart-bar"></i> Laporan</a>
+                <a href="history.html"><i class="fas fa-history"></i> History</a>
+                <a href="#" id="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h2>Pemesanan Buku</h2>
+        </div>
+
+        <div class="checkout-layout">
+            <!-- Ringkasan Pesanan -->
+            <div class="order-summary card">
+                <h3><i class="fas fa-receipt"></i> Ringkasan Pesanan</h3>
+                <div id="orderItems" class="order-items">
+                    <div class="empty-order">
+                        <i class="fas fa-shopping-cart"></i>
+                        <p>Belum ada item dalam pesanan</p>
+                    </div>
+                </div>
+
+                <div class="order-total">
+                    <div class="total-row"><span>Subtotal:</span><span id="subtotal">Rp 0</span></div>
+                    <div class="total-row"><span>Diskon:</span><span id="discount">Rp 0</span></div>
+                    <div class="total-row"><span>Ongkos Kirim:</span><span id="shipping">Rp 0</span></div>
+                    <div class="total-row grand-total"><span>Total:</span><span id="total">Rp 0</span></div>
+                </div>
+
+                <button id="addItemBtn" class="btn-secondary"><i class="fas fa-plus"></i> Tambah Item</button>
+            </div>
+
+            <!-- Informasi Pelanggan -->
+            <div class="customer-info card">
+                <h3><i class="fas fa-user"></i> Informasi Pemesan</h3>
+                <form id="checkoutForm" class="checkout-form">
+                    <div class="form-group">
+                        <label for="customerName"><i class="fas fa-user"></i> Nama Lengkap</label>
+                        <input type="text" id="customerName" placeholder="Masukkan nama lengkap" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerEmail"><i class="fas fa-envelope"></i> Email</label>
+                        <input type="email" id="customerEmail" placeholder="nama@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone"><i class="fas fa-phone"></i> No. Telepon</label>
+                        <input type="tel" id="customerPhone" placeholder="08xxxxxxxxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerAddress"><i class="fas fa-map-marker-alt"></i> Alamat Lengkap</label>
+                        <textarea id="customerAddress" rows="3" placeholder="Tulis alamat lengkap Anda"
+                            required></textarea>
+                    </div>
+
+                    <!-- Metode Pembayaran -->
+                    <div class="form-group">
+                        <label for="paymentMethod"><i class="fas fa-credit-card"></i> Metode Pembayaran</label>
+                        <select id="paymentMethod" required>
+                            <option value="">Pilih metode</option>
+                            <option value="transfer">Transfer Bank</option>
+                            <option value="cod">Bayar di Tempat (COD)</option>
+                            <option value="ewallet">E-Wallet (OVO/DANA/Gopay)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-full"><i class="fas fa-check"></i> Konfirmasi
+                        Pesanan</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Pilih Buku -->
+    <div id="addItemModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4><i class="fas fa-plus-circle"></i> Pilih Buku</h4>
+                <span class="close">&times;</span>
+            </div>
+            <div id="bookList" class="book-list"></div>
+            <div class="quantity-box">
+                <label for="quantity">Jumlah</label>
+                <input type="number" id="quantity" value="1" min="1">
+            </div>
+            <button id="addToOrder" class="btn-primary"><i class="fas fa-cart-plus"></i> Tambah ke Pesanan</button>
+        </div>
+    </div>
+
+    <!-- Toggle Theme dengan Slider -->
+    <div class="theme-toggle-container">
+        <label class="theme-toggle-label">
+            <input type="checkbox" id="themeToggle">
+            <span class="theme-slider">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+            </span>
+        </label>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Memuat...</p>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!-- Success checking validatorW3 -->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Pemesanan - Toko Buku Online</title>
+
+  <!-- FontAwesome + CSS utama -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/theme.css">
+
+  <!-- Library export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+</head>
+
+<body class="light-mode">
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <i class="fas fa-book-open"></i>
+        <h1>Toko Buku Online</h1>
+      </div>
+      <nav class="nav">
+        <a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+        <a href="stok.html"><i class="fas fa-boxes"></i> Katalog</a>
+        <a href="checkout.html"><i class="fas fa-shopping-cart"></i> Pemesanan</a>
+        <a href="tracking.html"><i class="fas fa-truck"></i> Tracking</a>
+        <a href="laporan.html" class="active"><i class="fas fa-chart-bar"></i> Laporan</a>
+        <a href="history.html"><i class="fas fa-history"></i> History</a>
+        <a href="#" id="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h2><i class="fas fa-chart-bar"></i> Laporan Pemesanan</h2>
+      <div>
+        <button class="btn-primary" id="downloadExcel"><i class="fas fa-file-excel"></i> Excel</button>
+        <button class="btn-primary" id="downloadPDF"><i class="fas fa-file-pdf"></i> PDF</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <table id="laporanTable" style="width:100%; border-collapse:collapse;">
+        <thead>
+          <tr style="border-bottom:2px solid var(--border-light);">
+            <th style="padding:12px; text-align:left;">ID Pesanan</th>
+            <th style="padding:12px; text-align:left;">Tanggal</th>
+            <th style="padding:12px; text-align:left;">Pelanggan</th>
+            <th style="padding:12px; text-align:left;">Total</th>
+            <th style="padding:12px; text-align:left;">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:12px;">ORD-001</td>
+            <td style="padding:12px;">2 Nov 2025</td>
+            <td style="padding:12px;">Rina Wulandari</td>
+            <td style="padding:12px;">Rp 350.000</td>
+            <td style="padding:12px; color:var(--success);">Selesai</td>
+          </tr>
+          <tr>
+            <td style="padding:12px;">ORD-002</td>
+            <td style="padding:12px;">1 Nov 2025</td>
+            <td style="padding:12px;">Agus Pranoto</td>
+            <td style="padding:12px;">Rp 120.000</td>
+            <td style="padding:12px; color:var(--warning);">Menunggu</td>
+          </tr>
+          <tr>
+            <td style="padding:12px;">ORD-003</td>
+            <td style="padding:12px;">31 Okt 2025</td>
+            <td style="padding:12px;">Siti Marlina</td>
+            <td style="padding:12px;">Rp 220.000</td>
+            <td style="padding:12px; color:var(--danger);">Dibatalkan</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Theme Toggle -->
+  <div class="theme-toggle-container">
+    <label class="theme-toggle-label">
+      <input type="checkbox" id="themeToggle">
+      <span class="theme-slider">
+        <i class="fas fa-sun"></i>
+        <i class="fas fa-moon"></i>
+      </span>
+    </label>
+  </div>
+
+  <!-- Loading Screen -->
+  <div id="loadingScreen" class="loading-screen">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p>Memuat...</p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/laporan.js"></script>
+
+</body>
+
+</html>

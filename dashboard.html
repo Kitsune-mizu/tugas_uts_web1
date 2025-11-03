@@ -1,0 +1,106 @@
+<!-- Success checking validatorW3 -->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Toko Buku Online</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+
+<body class="light-mode">
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <h1>Toko Buku Online</h1>
+            </div>
+            <nav class="nav">
+                <a href="dashboard.html" class="active"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="stok.html"><i class="fas fa-boxes"></i> Katalog</a>
+                <a href="checkout.html" id="navPemesanan"><i class="fas fa-shopping-cart"></i> Pemesanan</a>
+                <a href="tracking.html"><i class="fas fa-truck"></i> Tracking</a>
+                <a href="laporan.html" class="active"><i class="fas fa-chart-bar"></i> Laporan</a>
+                <a href="history.html" class="active"><i class="fas fa-history"></i> History</a>
+                <a href="#" id="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="greeting-section">
+            <h2 id="greeting">Selamat Pagi!</h2>
+            <p id="currentTime"></p>
+        </div>
+
+        <div class="dashboard-grid">
+            <!-- Katalog Buku -->
+            <div class="card" id="cardKatalog">
+                <div class="card-icon"><i class="fas fa-boxes"></i></div>
+                <h3>Katalog Buku</h3>
+                <p>Kelola dan lihat stok buku yang tersedia</p>
+                <div class="card-buttons">
+                    <a href="stok.html" class="btn-secondary">Lihat Katalog</a>
+                </div>
+            </div>
+
+            <!-- Tracking Pengiriman -->
+            <div class="card" id="cardTracking">
+                <div class="card-icon"><i class="fas fa-truck"></i></div>
+                <h3>Tracking Pengiriman</h3>
+                <p>Lacak status pengiriman pesanan Anda</p>
+                <div class="card-buttons">
+                    <a href="tracking.html" class="btn-secondary">Lacak Pengiriman</a>
+                </div>
+            </div>
+
+            <!-- Laporan Pemesanan -->
+            <div class="card" id="cardLaporan">
+                <div class="card-icon"><i class="fas fa-chart-bar"></i></div>
+                <h3>Laporan Pemesanan</h3>
+                <p>Lihat laporan dan statistik pemesanan</p>
+                <div class="card-buttons">
+                    <a href="laporan.html" class="btn-secondary">Lihat Laporan</a>
+                </div>
+            </div>
+
+            <!-- Pemesanan (Hanya User) -->
+            <div class="card" id="cardPemesanan">
+                <div class="card-icon"><i class="fas fa-shopping-cart"></i></div>
+                <h3>Pemesanan</h3>
+                <p>Lakukan pemesanan buku Anda</p>
+                <div class="card-buttons">
+                    <a href="checkout.html" class="btn-secondary">Lihat Pemesanan</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toggle Theme dengan Slider -->
+    <div class="theme-toggle-container">
+        <label class="theme-toggle-label">
+            <input type="checkbox" id="themeToggle">
+            <span class="theme-slider">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+            </span>
+        </label>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Memuat...</p>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

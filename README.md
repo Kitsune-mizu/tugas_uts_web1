@@ -29,7 +29,7 @@ tugas-uts-web1/
 └── js/
     ├── checkout.js
     ├── dashboard.js
-    ├── data.js
+    ├── data.js <---- yang sudah di sediakan
     ├── history.js
     ├── laporan.js
     ├── script.js
@@ -37,6 +37,8 @@ tugas-uts-web1/
     ├── theme.js
     └── tracking.js
 ```
+## LINK YouTube 
+[![Watch the video](https://img.youtube.com/vi/yZejLq1To_4/hqdefault.jpg)](https://youtu.be/yZejLq1To_4?si=FlEWyZRXB93YeMlS)
 
 ## Preview untuk tampilan web, di video kurang jelas tampilannya karena keterbatasan device
 ## Tampilan untuk User switch mode terang (default)

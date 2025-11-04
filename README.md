@@ -1,4 +1,43 @@
 # tugas_uts_web1
+## Struktur File
+
+```
+tugas-uts-web1/
+├── README.md
+├── checkout.html
+├── dashboard.html
+├── history.html
+├── index.html
+├── laporan.html
+├── stok.html
+├── tracking.html
+|
+├── css/
+│   ├── checkout.css
+│   ├── stok.css
+│   ├── style.css
+│   ├── theme.css
+│   └── tracking.css
+|
+├── img/
+│   ├── kepemimpinan.jpg
+│   ├── manajemen_keuangan.jpg
+│   ├── mikrobiologi.jpg
+│   ├── paud_perkembangan.jpg
+│   └── pengantar_komunikasi.jpg
+|
+└── js/
+    ├── checkout.js
+    ├── dashboard.js
+    ├── data.js
+    ├── history.js
+    ├── laporan.js
+    ├── script.js
+    ├── stok.js
+    ├── theme.js
+    └── tracking.js
+```
+
 ## Preview untuk tampilan web, di video kurang jelas tampilannya karena keterbatasan device
 ## Tampilan untuk User switch mode terang (default)
 ### index
